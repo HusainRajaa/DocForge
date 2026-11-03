@@ -1,0 +1,43 @@
+name: DocForge
+options:
+  bundleIdPrefix: com.docforge
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+
+settings:
+  MACOSX_DEPLOYMENT_TARGET: "13.0"
+  SWIFT_VERSION: "5.9"
+  GENERATE_INFOPLIST_FILE: YES
+  CURRENT_PROJECT_VERSION: 1
+  MARKETING_VERSION: "1.0.0"
+
+targets:
+  DocForge:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/DocForgeKit
+      - path: Sources/DocForgeApp
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.docforge.app
+      INFOPLIST_KEY_CFBundleDisplayName: DocForge
+      INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026 DocForge. All rights reserved."
+      ENABLE_HARDENED_RUNTIME: YES
+      COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - framework: PDFKit.framework
+      - framework: Vision.framework
+      - framework: WebKit.framework
+      - framework: CoreImage.framework
+      - framework: ImageIO.framework
+      - framework: UniformTypeIdentifiers.framework
+
+  DocForgeTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/DocForgeTests
+    dependencies:
+      - target: DocForge
+

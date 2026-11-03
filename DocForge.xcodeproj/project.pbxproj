@@ -1,0 +1,467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		318A825B740D8D5BC14BC691 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 31FB3D035D4A670F5F3D1142 /* WebKit.framework */; };
+		405939E89FD78CE7150DB9AD /* WebKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 31FB3D035D4A670F5F3D1142 /* WebKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		500CED19247004A96FE02961 /* PDFKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FF7605F9E350A42E3818AEE9 /* PDFKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		57DC936D855BCD77DFA4BCE8 /* CoreImage.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D3B6A11151AF2382BB8B6517 /* CoreImage.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5C85E161638DD23A513F5EBA /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 761CF77212E1447674231BBE /* UniformTypeIdentifiers.framework */; };
+		82D1A4599E832B3961BC1EAA /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 882BFB59CB85774646B6E58B /* Vision.framework */; };
+		8873803193975315E4D2E1C3 /* UniformTypeIdentifiers.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 761CF77212E1447674231BBE /* UniformTypeIdentifiers.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A9757CBBBF95211690A729FD /* Vision.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 882BFB59CB85774646B6E58B /* Vision.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C05629004E57CB4ACA096A79 /* ImageIO.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1010BD0C123D5E8C7089577C /* ImageIO.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		E42D5AC85BE743FC3EFE18E9 /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1010BD0C123D5E8C7089577C /* ImageIO.framework */; };
+		F003C53BD8AC764054FEBA2E /* CoreImage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3B6A11151AF2382BB8B6517 /* CoreImage.framework */; };
+		F126CF43315E5CF8A90AAF05 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF7605F9E350A42E3818AEE9 /* PDFKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D9522921460376E8C9924B4F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8024EAD724EB414750910FA3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15E1416FF0641F7F74BC55F8;
+			remoteInfo = DocForge;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C7D25CF351A132FC0BF8BEE4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				500CED19247004A96FE02961 /* PDFKit.framework in Embed Frameworks */,
+				A9757CBBBF95211690A729FD /* Vision.framework in Embed Frameworks */,
+				405939E89FD78CE7150DB9AD /* WebKit.framework in Embed Frameworks */,
+				57DC936D855BCD77DFA4BCE8 /* CoreImage.framework in Embed Frameworks */,
+				C05629004E57CB4ACA096A79 /* ImageIO.framework in Embed Frameworks */,
+				8873803193975315E4D2E1C3 /* UniformTypeIdentifiers.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1010BD0C123D5E8C7089577C /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ImageIO.framework; sourceTree = "<group>"; };
+		31FB3D035D4A670F5F3D1142 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = WebKit.framework; sourceTree = "<group>"; };
+		44B4A910C36433B21F1D40F9 /* DocForgeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DocForgeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		761CF77212E1447674231BBE /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = UniformTypeIdentifiers.framework; sourceTree = "<group>"; };
+		882BFB59CB85774646B6E58B /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Vision.framework; sourceTree = "<group>"; };
+		95A2D24B446B8091498D0BB8 /* DocForge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DocForge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3B6A11151AF2382BB8B6517 /* CoreImage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreImage.framework; sourceTree = "<group>"; };
+		FF7605F9E350A42E3818AEE9 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = PDFKit.framework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2A90084E6DBA7A6139C53CE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F126CF43315E5CF8A90AAF05 /* PDFKit.framework in Frameworks */,
+				82D1A4599E832B3961BC1EAA /* Vision.framework in Frameworks */,
+				318A825B740D8D5BC14BC691 /* WebKit.framework in Frameworks */,
+				F003C53BD8AC764054FEBA2E /* CoreImage.framework in Frameworks */,
+				E42D5AC85BE743FC3EFE18E9 /* ImageIO.framework in Frameworks */,
+				5C85E161638DD23A513F5EBA /* UniformTypeIdentifiers.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		26E71BD4D79D0453FD80EA7F /* DocForgeApp */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = DocForgeApp;
+			path = Sources/DocForgeApp;
+			sourceTree = "<group>";
+		};
+		2735F340CA2F437A186A6BFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				95A2D24B446B8091498D0BB8 /* DocForge.app */,
+				44B4A910C36433B21F1D40F9 /* DocForgeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2FD6B579A1AD8699FDAFDE08 = {
+			isa = PBXGroup;
+			children = (
+				26E71BD4D79D0453FD80EA7F /* DocForgeApp */,
+				B8DEDDEC55547DDB6CC2CE82 /* DocForgeKit */,
+				5C976B22E450BF5077BB8E35 /* DocForgeTests */,
+				55A690C3369F4B63E1256469 /* Frameworks */,
+				2735F340CA2F437A186A6BFA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		55A690C3369F4B63E1256469 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D3B6A11151AF2382BB8B6517 /* CoreImage.framework */,
+				1010BD0C123D5E8C7089577C /* ImageIO.framework */,
+				FF7605F9E350A42E3818AEE9 /* PDFKit.framework */,
+				761CF77212E1447674231BBE /* UniformTypeIdentifiers.framework */,
+				882BFB59CB85774646B6E58B /* Vision.framework */,
+				31FB3D035D4A670F5F3D1142 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5C976B22E450BF5077BB8E35 /* DocForgeTests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = DocForgeTests;
+			path = Tests/DocForgeTests;
+			sourceTree = "<group>";
+		};
+		B8DEDDEC55547DDB6CC2CE82 /* DocForgeKit */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = DocForgeKit;
+			path = Sources/DocForgeKit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15E1416FF0641F7F74BC55F8 /* DocForge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09928876040A22FBAF5992B9 /* Build configuration list for PBXNativeTarget "DocForge" */;
+			buildPhases = (
+				E5B7D06800E8AAC43C57EF47 /* Sources */,
+				2A90084E6DBA7A6139C53CE5 /* Frameworks */,
+				C7D25CF351A132FC0BF8BEE4 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DocForge;
+			packageProductDependencies = (
+			);
+			productName = DocForge;
+			productReference = 95A2D24B446B8091498D0BB8 /* DocForge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7D0645D21B00E408B2BAE164 /* DocForgeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7057F0A740773595E30855F3 /* Build configuration list for PBXNativeTarget "DocForgeTests" */;
+			buildPhases = (
+				2E6C3BA97E26564273C72241 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF541CCA2C340D8EB78E9712 /* PBXTargetDependency */,
+			);
+			name = DocForgeTests;
+			packageProductDependencies = (
+			);
+			productName = DocForgeTests;
+			productReference = 44B4A910C36433B21F1D40F9 /* DocForgeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8024EAD724EB414750910FA3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 70CC35315D0B0C6646B26F82 /* Build configuration list for PBXProject "DocForge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2FD6B579A1AD8699FDAFDE08;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2735F340CA2F437A186A6BFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				15E1416FF0641F7F74BC55F8 /* DocForge */,
+				7D0645D21B00E408B2BAE164 /* DocForgeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E6C3BA97E26564273C72241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5B7D06800E8AAC43C57EF47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FF541CCA2C340D8EB78E9712 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 15E1416FF0641F7F74BC55F8 /* DocForge */;
+			targetProxy = D9522921460376E8C9924B4F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36B79C405D99D167143CEC9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.docforge.DocForgeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DocForge.app/Contents/MacOS/DocForge";
+			};
+			name = Release;
+		};
+		637C80BE8599C6CF0054E296 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.docforge.DocForgeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DocForge.app/Contents/MacOS/DocForge";
+			};
+			name = Debug;
+		};
+		B30308FAE11F94A5C8C2F388 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = DocForge;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 DocForge. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.docforge.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B5B2661354818781D9C7CF4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = DocForge;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 DocForge. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.docforge.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D437252E167DD4F77CF1C14A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		EA197278A9E5EFAB0DBEBE64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09928876040A22FBAF5992B9 /* Build configuration list for PBXNativeTarget "DocForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B30308FAE11F94A5C8C2F388 /* Debug */,
+				B5B2661354818781D9C7CF4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7057F0A740773595E30855F3 /* Build configuration list for PBXNativeTarget "DocForgeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				637C80BE8599C6CF0054E296 /* Debug */,
+				36B79C405D99D167143CEC9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		70CC35315D0B0C6646B26F82 /* Build configuration list for PBXProject "DocForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA197278A9E5EFAB0DBEBE64 /* Debug */,
+				D437252E167DD4F77CF1C14A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8024EAD724EB414750910FA3 /* Project object */;
+}
